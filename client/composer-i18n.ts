@@ -1,0 +1,17 @@
+export const composerZh: Record<string, string> = {
+  "Text only": "轻量对话",
+  "Text only · No tools, projects or bot memory": "轻量对话 · 不加载工具、项目和助手记忆",
+  "Text only is on. Start a new chat to use tools.": "此会话为轻量对话。要使用工具，请另开会话。",
+  "Expand composer": "展开输入框",
+  "Restore composer": "收起输入框",
+  "Message {{name}} · Type / for commands": "发消息给 {{name}} · 输入 / 选择指令",
+  "Message {{name}} · @ to choose teammates": "发消息给 {{name}} · 输入 @ 选择成员",
+  "Insert command": "插入指令",
+  "Work on a PM task": "处理 PM 任务",
+  "Remember a fact": "记住一条信息",
+  "Chat model": "当前会话模型",
+  "Model for new chats": "新会话的模型设置",
+  "Stopping…": "正在停止…",
+  "Remove @{{name}}": "移除 @{{name}}",
+  "No matching teammates": "没有匹配的团队成员",
+};

@@ -1,0 +1,9 @@
+{
+  "id": "dovspace-bots",
+  "name": "Dovspace Bots",
+  "description": "PM-native bots for Dovspace: scoped PM tools, chats, memory, routines, teams, PM events and approval cards.",
+  "build": [["npm", "ci", "--omit=dev", "--ignore-scripts"]],
+  "requirements": {
+    "paseo": ">=0.17.4"
+  }
+}
